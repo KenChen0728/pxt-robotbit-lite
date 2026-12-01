@@ -7,6 +7,7 @@
 - 隱藏（程式未刪，只是不顯示）：Geekservo、步進馬達、步進小車、延時馬達、LED 矩陣、超音波。
 - 移除相依：neopixel、ModulePlus（SensorPlus）、microphone，工具箱只剩一個 Robotbit 分類。
 - 注意：舊專案若用過原版的「RGB」積木搭配 Neopixel 積木，改用本擴充後要改用新的 RGB 積木。
+- v0.5.1：「兩顆馬達」積木改成一行、第二顆預設 M2B；RGB 預設亮度 80→30；橙色調得比較不像黃色。
 
 ---
 

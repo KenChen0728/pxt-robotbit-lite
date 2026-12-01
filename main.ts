@@ -13,7 +13,7 @@ enum RgbColors {
     //% block=red
     Red = 0xFF0000,
     //% block=orange
-    Orange = 0xFF8000,
+    Orange = 0xFF3000,
     //% block=yellow
     Yellow = 0xFFFF00,
     //% block=green
@@ -233,7 +233,7 @@ namespace robotbit {
     const RGB_PIN = DigitalPin.P16
     const RGB_COUNT = 4
     let rgbBuf: Buffer = null
-    let rgbBrightness = 80
+    let rgbBrightness = 30
 
     function rgbShow(): void {
         if (!rgbBuf) rgbBuf = pins.createBuffer(RGB_COUNT * 3)
@@ -302,7 +302,7 @@ namespace robotbit {
      */
     //% blockId=robotbit_lite_rgb_brightness block="RGB brightness %brightness"
     //% group="RGB" weight=45
-    //% brightness.min=0 brightness.max=255 brightness.defl=80
+    //% brightness.min=0 brightness.max=255 brightness.defl=30
     export function rgbSetBrightness(brightness: number): void {
         rgbBrightness = Math.max(0, Math.min(255, brightness))
     }
@@ -548,6 +548,9 @@ namespace robotbit {
     //% group="Motor" weight=58
     //% speed1.min=-255 speed1.max=255
     //% speed2.min=-255 speed2.max=255
+    //% motor1.defl=robotbit.Motors.M1A motor2.defl=robotbit.Motors.M2B
+    //% speed1.defl=150 speed2.defl=150
+    //% inlineInputMode=inline
     //% name.fieldEditor="gridpicker" name.fieldOptions.columns=4
     export function MotorRunDual(motor1: Motors, speed1: number, motor2: Motors, speed2: number): void {
         MotorRun(motor1, speed1);

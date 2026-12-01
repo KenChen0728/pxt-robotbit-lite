@@ -1,6 +1,6 @@
 {
     "name": "robotbit",
-    "version": "0.5.0",
+    "version": "0.5.1",
     "description": "Kittenbot Robotbit 課堂精簡版（馬達、9g 舵機、RGB 燈），修改自 KittenBot pxt-robotbit",
     "license": "MIT",
     "dependencies": {
